@@ -1,4 +1,3 @@
-//Не стал сильно заморачиваться над клиентом, вдруг это зря)
 #include <iostream>
 #include <string>
 #include <cstring>
